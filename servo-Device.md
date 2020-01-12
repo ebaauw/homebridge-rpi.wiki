@@ -4,10 +4,12 @@ A `servo` device exposes a servo motor connected to a GPIO pin.
 homebridge-rpi configures the GPIO pin for output.
 Currently, homebridge-rpi is hard-coded to use `pigpiod`'s default frequency and range for servo's.
 
-The device is exposed as a separate HomeKit accessory, with a _Slat_ service.
+The device is exposed as a separate HomeKit accessory, with a _Switch_ service.
 Through this service, you can control the servo motor from HomeKit.
 The _Target Tilt Angle_ values of -90°, ..., 0, ..., 90° are mapped to a pulse width of 500, ..., 1500, ..., 2500.
 homebridge-rpi polls `pigpiod` to read back the servo motor's actual position, updating _Current Tilt Angle_.
+Note that Apple's Home app doesn't support the _Tilt Angle_ characteristics.
+You need to use another HomeKit app to use them.
 
 The `servo` device uses the following config.json keys:
 
