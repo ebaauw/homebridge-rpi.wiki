@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**[Supported Devices](supported-devices)**
+**[Supported Devices](Supported-Devices)**
 - [`blinkt` Device](blinkt-device)
 - [`button` Device](button-device)
 - [`contact` Device](contact-device)
