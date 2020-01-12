@@ -3,6 +3,7 @@
 A `blinkt` device exposes a Pimoroni [Blinkt!](https://shop.pimoroni.com/products/blinkt) or compatible device,
 like the LED of the Pimoroni [Fan SHIM](https://shop.pimoroni.com/products/fan-shim).
 These devices control a series of individually addressable LEDs, using two GPIO pins: one for the clock signal and one for the data signal.
+homebridge-zp configures the GPIOs for output.
 
 The device is exposed as a separate HomeKit accessory, with a _Lightbulb_ service per LED.
 Through this service, the LEDs brightness and colour can be controlled from HomeKit.
