@@ -1,4 +1,22 @@
-## Supported Devices
+## Raspberry Pi
+
+A Raspberry Pi contains internal sensors for CPU temperature, frequency, voltage.
+These sensors are read using the `vcgencmd` command.
+The Raspbian Linux operating system provides `date` to read the system time, and `uptime` to read the load average.
+homebridge-rpi contains a [script](https://github.com/ebaauw/homebridge-rpi/blob/master/opt/pigpio/cgi/vcgencmd) that executes these commands, saving the output into a file.
+homebridge-rpi periodically executes this command, through the `pigpiod` daemon, processing the output.
+
+Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service.
+Through this service, the Pi's CPU temperature can be monitored.
+
+
+
+The _Temperature Sensor_ contains additional characteristics for CPU frequency, CPU voltage, system load, and whether the system currently has under voltage or throttled the CPU frequency.
+As Apple's Home app doesn't support custom characteristics, you need to use another HomeKit app to monitor these.
+homebridge-zp also exposes a _History_ service, so
+[Eve](https://www.evehome.com/en/eve-app) shows the history for the CPU temperature.
+
+## GPIO Devices
 
 homebridge-rpi supports the following GPIO-connected devices:
 
