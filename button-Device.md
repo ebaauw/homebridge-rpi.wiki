@@ -14,8 +14,6 @@ with a separate _Button_ section per service in the _Configuration_ screen to co
 Note that you need a [home hub](https://support.apple.com/en-us/HT207057) for this.
 Currently, the timings for _Double Press_ and _Long Press_ are hard-coded to 500 msec and 1000 msec.
 
-Through this service, you can configure actions HomeKit, to be triggered by the button.
-
 The `button` device uses the following config.json keys:
 
 key | type | Description
