@@ -3,7 +3,8 @@
 A `contact` device exposes a contact sensor connected to a GPIO pin.
 homebridge-rpi configures the GPIO pin for input.
 Currently, homebridge-zp is hard-coded to configure a pull-up resister for the GPIO pin.
-homebridge-zp debounces the input signal; currently this is hard-coded to 20 msec.
+homebridge-rpi configures `pigpiod` to send real-time notifications when the GPIO state changes.
+homebridge-rpi debounces the input signal; currently this is hard-coded to 20 msec.
 
 The device is exposed as a separate HomeKit accessory, with a _Contact Sensor_ service.
 Through this service, you can monitor the contact sensor state in HomeKit, or even configure HomeKit push notifications.
