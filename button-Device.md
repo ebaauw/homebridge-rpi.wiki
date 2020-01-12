@@ -2,9 +2,9 @@
 
 A `button` device exposes a push button connected to a GPIO pin.
 homebridge-rpi configures the GPIO pin for input.
-Currently, homebridge-zp is hard-coded to configure a pull-up resister for the GPIO pin.
-homebridge-zp configures `pigpiod` to send real-time notifications when the GPIO state changes.
-homebridge-zp debounces the input signal; currently this is hard-coded to 20 msec.
+Currently, homebridge-rpi is hard-coded to configure a pull-up resister for the GPIO pin.
+homebridge-rpi configures `pigpiod` to send real-time notifications when the GPIO state changes.
+homebridge-rpi debounces the input signal; currently this is hard-coded to 20 msec.
 
 The device is exposed under the HomeKit accessory for the Raspberry Pi,
 as a _Stateless Programmable Switch_ service.
