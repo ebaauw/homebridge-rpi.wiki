@@ -23,5 +23,5 @@ Device    | State | HomeKit Service(s) | Description
 [`button`](button-device)  | push | _Stateless Programmable Switch_ | Push button.
 [`contact`](contact-device) | push | _Contact Sensor_ | Contact sensor.
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Contact Sensor_ | Pimoroni FanShim.
-[`servo`](servo-device) | poll | _Slat_ | Servo motor.
+[`servo`](servo-device) | poll | _Switch_ | Servo motor.
 [`switch`](switch-device) | push | _Switch_ | Generic on/off device.
