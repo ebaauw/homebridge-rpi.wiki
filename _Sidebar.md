@@ -6,4 +6,4 @@
 - [`contact` Device](contact-device)
 - [`fanshim` Device](fanshim-device)
 - [`servo` Device](servo-device)
-- [`switch Device](switch-device)
+- [`switch` Device](switch-device)
