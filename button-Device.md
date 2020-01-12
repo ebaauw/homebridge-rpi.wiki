@@ -1,3 +1,5 @@
+### `button` Device
+
 A `button` device exposes a push button connected to a GPIO pin.
 homebridge-rpi configures the GPIO pin for input.
 Currently, homebridge-zp is hard-coded to configure a pull-up resister for the GPIO pin.
