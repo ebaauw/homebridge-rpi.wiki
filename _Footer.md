@@ -1,1 +1,1 @@
-[Home](Home) | [Supported Devices](Supported-Devices)
+[Home](Home) | [Hardware Monitoring](Hardware-Monitoring)| [Supported Devices](Supported-Devices)
