@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**[Raspberry Pi Hardware Monitoring](Raspberry-Pi-Hardware-Monitoring)**
+**[Hardware Monitoring](Hardware-Monitoring)**
 
 **[Supported Devices](Supported-Devices)**
 - [`blinkt` Device](blinkt-device)
