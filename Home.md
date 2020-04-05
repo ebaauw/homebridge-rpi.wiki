@@ -1,1 +1,1 @@
-Welcome to the homebridge-rpi wiki!
+Welcome to the Homebridge RPi Wiki!
