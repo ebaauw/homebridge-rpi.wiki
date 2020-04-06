@@ -1,6 +1,6 @@
 A Raspberry Pi runs safely without any cooling solutions.
 When it's about to get too hot, it throttles back the CPU frequency and voltage, in order to protect the hardware.
-If that doesn't help, the Pi with halt.
+If that doesn't help, the Pi will halt.
 
 If course, you don't want your Pi to reduce the CPU speed, as it severely impacts performance.
 One of the features of Homebridge RPi is to monitor the Pi hardware, so you can check if additional cooling measures are needed.
