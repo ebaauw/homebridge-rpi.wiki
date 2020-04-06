@@ -1,5 +1,5 @@
 A Raspberry Pi runs safely without any cooling solutions.
-When it's are about to get too hot, it throttles back the CPU frequency and voltage, in order to protect the hardware.
+When it's about to get too hot, it throttles back the CPU frequency and voltage, in order to protect the hardware.
 If that doesn't help, the Pi with halt.
 
 If course, you don't want your Pi to reduce the CPU speed, as it severely impacts performance.
