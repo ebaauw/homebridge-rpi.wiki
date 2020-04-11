@@ -3,6 +3,7 @@
 **[Hardware Monitoring](Hardware-Monitoring)**
 
 **[Raspberry Pi UPS](Raspberry-Pi-UPS)**
+
 **[Supported Devices](Supported-Devices)**
 - [`blinkt` Device](blinkt-device)
 - [`button` Device](button-device)
