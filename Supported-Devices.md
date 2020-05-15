@@ -1,17 +1,23 @@
 ## Raspberry Pi
 
-A Raspberry Pi contains internal sensors for CPU temperature, frequency, voltage.
-These sensors are read using the `vcgencmd` command.
-The Raspbian Linux operating system provides the `date` command to get the system time, and the `uptime` command to get the system load.
-homebridge-rpi contains a [script](https://github.com/ebaauw/homebridge-rpi/blob/master/opt/pigpio/cgi/vcgencmd) that executes these commands, saving the output into a JSON file.
-homebridge-rpi periodically executes this script, and reads the output file, through the `pigpiod` daemon.
-
 Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service.
 Through this service, the Pi's CPU temperature can be monitored.
 The _Temperature Sensor_ contains additional characteristics for CPU frequency, CPU voltage, whether the system currently has under voltage or throttled the CPU frequency, system time, and system load.
 As Apple's Home app doesn't support custom characteristics, you need to use another HomeKit app to monitor these.
-homebridge-zp also exposes a _History_ service, so
+Homebridge RPi also exposes a _History_ service, so
 [Eve](https://www.evehome.com/en/eve-app) shows the history for the CPU temperature.
+
+### Polling
+
+A Raspberry Pi contains internal sensors for CPU temperature, frequency, voltage.
+These sensors are read using the `vcgencmd` command, see [Hardware Monitoring](../Hardware-Monitoring).
+For the local Raspberry Pi, Homebridge RPi simply executes this command periodically.
+Note that the user running Homebridge needs to be a member of the `video` group, to be allowed to run `vcgencmd`.
+
+For a remote Raspberry Pi, Homebridge RPi contains a [script](https://github.com/ebaauw/homebridge-rpi/blob/master/opt/pigpio/cgi/getState) that executes these commands, saving the output into a JSON file.
+Homebridge RPi periodically executes this script, and reads the output file, through the `pigpio` connection.
+
+The rate for polling can be adjusted through the _Heartrate_ characteristic.  To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.  Note that this will result in a _Not Supported_ accessory in Apple's Home app (unless you're exposing one or more `button` devices for this Pi).
 
 ## GPIO Devices
 
