@@ -31,5 +31,6 @@ Device    | State | HomeKit Service(s) | Description
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Contact Sensor_ | Pimoroni FanShim.
 [`servo`](servo-device) | poll | _Switch_* | Servo motor.
 [`switch`](switch-device) | push | _Switch_ | Generic on/off device.
+[`valve`](valve-device) | push | _Valve_ | Generic valve device.
 
 *) With added _Current Tilt Angle_ and _Target Tilt Angle_ characteristics.
