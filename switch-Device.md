@@ -9,6 +9,7 @@ Through this service, you can control the GPIO output from HomeKit.
 
 Set `pulse` to make the switch behave like a (stateless) pulse switch, instead of a (stateful) rocker switch.
 With this setting, the switch turns off automatically after being turned on from HomeKit.
+If you want to turn off the connected device automatically after a longer set duration, use a [`valve`](#valve-device) device instead.
 
 The `switch` device uses the following config.json keys:
 
@@ -17,4 +18,4 @@ key | type | Description
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
 `reversed` | boolean | The device state is reversed.
-`pulse` | integer | The time (between 20ms and 1000ms) after which the switch is turned off automatically.
+`pulse` | integer | The time (between 20ms and 5000ms) after which the switch is turned off automatically.
