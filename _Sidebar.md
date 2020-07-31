@@ -9,6 +9,7 @@
 - [`button` Device](button-device)
 - [`contact` Device](contact-device)
 - [`fanshim` Device](fanshim-device)
+- [`light` Device](light-device)
 - [`servo` Device](servo-device)
 - [`switch` Device](switch-device)
 - [`valve` Device](valve-device)
