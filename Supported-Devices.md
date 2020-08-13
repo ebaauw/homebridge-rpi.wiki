@@ -1,11 +1,15 @@
 ## Raspberry Pi
 
-Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service.
+Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service and a _Smoke Sensor_ service.
 Through this service, the Pi's CPU temperature can be monitored.
+The _Smoke Sensor_ triggers when the CPU frequency is throttled or when the Raspberry Pi experiences under voltage.
 The _Temperature Sensor_ contains additional characteristics for CPU frequency, CPU voltage, whether the system currently has under voltage or has throttled the CPU frequency, system time, and system load.
 As Apple's Home app doesn't support custom characteristics, you need to use another HomeKit app to monitor these.
 Homebridge RPi also exposes a _History_ service, so
 [Eve](https://www.evehome.com/en/eve-app) shows the history for the CPU temperature.
+
+By default, HomeKit will send a push notification when the _Smoke Sensor_ triggers, but these can be configured in the Home app.
+By setting `noSmokeSensor` in config.json, you can prevent Homebridge RPi from exposing the smoke sensor.
 
 ### Polling
 
@@ -17,7 +21,7 @@ Note that the user running Homebridge needs to be a member of the `video` group,
 For a remote Raspberry Pi, Homebridge RPi contains a [script](https://github.com/ebaauw/homebridge-rpi/blob/master/opt/pigpio/cgi/getState) that executes these commands, saving the output into a JSON file.
 Homebridge RPi periodically executes this script, and reads the output file, through the `pigpio` connection.
 
-The rate for polling can be adjusted through the _Heartrate_ characteristic.  To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.  With this setting, no _Temperature Sensor_ service will be exposed.  Note that this will result in a _Not Supported_ accessory in Apple's Home app (unless you're exposing one or more `button` devices for this Pi).
+The rate for polling can be adjusted through the _Heartrate_ characteristic.  To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.  With this setting, no _Temperature Sensor_ nor _Smoke Sensor_ service will be exposed.  Note that this will result in a _Not Supported_ accessory in Apple's Home app (unless you're exposing one or more `button` devices for this Pi).
 
 ## GPIO Devices
 
