@@ -1,4 +1,4 @@
-### `contact` Device
+### `smoke` Device
 
 A `smoke` device exposes a smoke, fire, or heat sensor connected to a GPIO pin.
 homebridge-rpi configures the GPIO pin for input.
