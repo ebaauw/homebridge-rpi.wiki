@@ -21,7 +21,11 @@ Note that the user running Homebridge needs to be a member of the `video` group,
 For a remote Raspberry Pi, Homebridge RPi contains a [script](https://github.com/ebaauw/homebridge-rpi/blob/master/opt/pigpio/cgi/getState) that executes these commands, saving the output into a JSON file.
 Homebridge RPi periodically executes this script, and reads the output file, through the `pigpio` connection.
 
-The rate for polling can be adjusted through the _Heartrate_ characteristic.  To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.  With this setting, no _Temperature Sensor_ nor _Smoke Sensor_ service will be exposed.  Note that this will result in a _Not Supported_ accessory in Apple's Home app (unless you're exposing one or more `button` devices for this Pi).
+The rate for polling can be adjusted through the _Heartrate_ characteristic.
+To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.
+With this setting, no _Temperature Sensor_ nor _Smoke Sensor_ service will be exposed.
+Note that this will result in a _Not Supported_ accessory in Apple's Home app
+(unless you're exposing one or more `button` devices for this Pi).
 
 ## GPIO Devices
 
@@ -40,3 +44,10 @@ Device    | State | HomeKit Service(s) | Description
 [`valve`](valve-device) | push | _Valve_ | Generic valve device.
 
 *) With added _Current Tilt Angle_ and _Target Tilt Angle_ characteristics.
+
+`pigpiod` monitors the state of the GPIO pins, sending notifications on state changes.
+For the binary devices, Homebridge RPi subscribes to these notifications.
+Homebridge RPi polls the state of "level" devices, like `light` and `servo`.
+The state of devices that are controlled using a serial signal cannot be retrieved.
+For these devices, like the `blinkt`, Homebridge RPi echoes the state last set.
+This might not be the actual state, when other programmes change the state as well, bypassing Homebridge RPi.
