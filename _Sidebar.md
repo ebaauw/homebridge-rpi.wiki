@@ -11,5 +11,6 @@
 - [`fanshim` Device](fanshim-device)
 - [`light` Device](light-device)
 - [`servo` Device](servo-device)
+- [`smoke` Device](smoke-device)
 - [`switch` Device](switch-device)
 - [`valve` Device](valve-device)
