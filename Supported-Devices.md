@@ -35,6 +35,7 @@ Device    | State | HomeKit Service(s) | Description
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Contact Sensor_ | Pimoroni FanShim.
 [`light`](light-device) | poll | _Lightbulb_ | Dimmable light (using PWM).
 [`servo`](servo-device) | poll | _Switch_* | Servo motor.
+[`smoke`](smoke-device) | push | _Smoke Sensor_ | Smoke sensor.
 [`switch`](switch-device) | push | _Switch_ | Generic on/off device.
 [`valve`](valve-device) | push | _Valve_ | Generic valve device.
 
