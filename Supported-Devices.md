@@ -51,3 +51,13 @@ Homebridge RPi polls the state of "level" devices, like `light` and `servo`.
 The state of devices that are controlled using a serial signal cannot be retrieved.
 For these devices, like the `blinkt`, Homebridge RPi echoes the state last set.
 This might not be the actual state, when other programmes change the state as well, bypassing Homebridge RPi.
+
+### Device State
+For input devices, Homebridge RPi configures the corresponding GPIO pin with a pull-up register.
+This means that the GPIO pin is high by default, and low on input.
+To reverse this logic, set `reversed` in config.json.
+
+For output devices, Homebridge RPi maps the corresponding GPIO pin to off for low; and to on for high.
+To reverse this logic, set `reversed` in config.json.
+In this case, you might want to set the pin to high when the Raspberry Pi boots, so the device is off by default.
+This is best done in through [GPIO Control in `/boot/config.txt`](https://www.raspberrypi.org/documentation/configuration/config-txt/gpio.md).
