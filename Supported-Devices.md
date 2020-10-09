@@ -57,7 +57,7 @@ For input devices, Homebridge RPi configures the corresponding GPIO pin with a p
 This means that the GPIO pin is high by default, and low on input.
 To reverse this logic, set `reversed` in config.json.
 
-For output devices, Homebridge RPi maps the corresponding GPIO pin to off for low; and to on for high.
+For output devices, Homebridge RPi maps the device state to off when the corresponding GPIO pin is low; and to on when the pin is high.
 To reverse this logic, set `reversed` in config.json.
 In this case, you might want to set the pin to high when the Raspberry Pi boots, so the device is off by default.
 This is best done in through [GPIO Control in `/boot/config.txt`](https://www.raspberrypi.org/documentation/configuration/config-txt/gpio.md).
