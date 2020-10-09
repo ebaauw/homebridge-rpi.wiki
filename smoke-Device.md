@@ -15,4 +15,4 @@ key | type | Description
 --- | ---- | -----------
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
-`reversed` | boolean | The device state is reversed.
+`reversed` | boolean | The device state is reversed, i.e. report smoke when the GPIO pin is high instead of low.
