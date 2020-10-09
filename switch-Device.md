@@ -17,5 +17,5 @@ key | type | Description
 --- | ---- | -----------
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
-`reversed` | boolean | The device state is reversed.
+`reversed` | boolean | The device state is reversed, i.e. set or report the switch as on when the GPIO state is low instead of high.
 `pulse` | integer | The time (between 20ms and 5000ms) after which the switch is turned off automatically.
