@@ -10,6 +10,7 @@
 - [`contact` Device](contact-device)
 - [`fanshim` Device](fanshim-device)
 - [`light` Device](light-device)
+- [`motion` Device](motion-device)
 - [`servo` Device](servo-device)
 - [`smoke` Device](smoke-device)
 - [`switch` Device](switch-device)
