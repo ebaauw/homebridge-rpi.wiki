@@ -1,7 +1,8 @@
 ## Raspberry Pi
 
-Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service and a _Smoke Sensor_ service.
-Through this service, the Pi's CPU temperature can be monitored.
+Each Raspberry Pi is exposed as a HomeKit accessory, with a _Temperature Sensor_ service, a _Lightbulb_ service, and a _Smoke Sensor_ service.
+Through the _Temperature Sensor_ service, the Pi's CPU temperature can be monitored.
+The _Lightbulb_ service provides control for the Pi's power LED.
 The _Smoke Sensor_ triggers when the CPU frequency is throttled or when the Raspberry Pi experiences under voltage.
 The _Temperature Sensor_ contains additional characteristics for CPU frequency, CPU voltage, whether the system currently has under voltage or has throttled the CPU frequency, system time, and system load.
 As Apple's Home app doesn't support custom characteristics, you need to use another HomeKit app to monitor these.
@@ -10,6 +11,7 @@ Homebridge RPi also exposes a _History_ service, so
 
 By default, HomeKit will send a push notification when the _Smoke Sensor_ triggers, but these can be configured in the Home app.
 By setting `noSmokeSensor` in config.json, you can prevent Homebridge RPi from exposing the smoke sensor.
+By setting `noPowerLed` in config.json, the _Lightbulb_ service can be suppressed.
 
 ### Polling
 
