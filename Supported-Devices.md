@@ -30,7 +30,7 @@ Note that this will result in a _Not Supported_ accessory in Apple's Home app.
 
 ## GPIO Devices
 
-homebridge-rpi supports the following GPIO-connected devices:
+Homebridge RPi supports the following GPIO-connected devices:
 
 Device    | State | I/O |HomeKit Service(s) | Description
 --------- | ----- | --- |------- | ----
