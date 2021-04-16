@@ -26,8 +26,7 @@ Homebridge RPi periodically executes this script, and reads the output file, thr
 The rate for polling can be adjusted through the _Heartrate_ characteristic.
 To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden` config.json.
 With this setting, no _Temperature Sensor_ nor _Smoke Sensor_ service will be exposed.
-Note that this will result in a _Not Supported_ accessory in Apple's Home app
-(unless you're exposing one or more `button` devices for this Pi).
+Note that this will result in a _Not Supported_ accessory in Apple's Home app.
 
 ## GPIO Devices
 
