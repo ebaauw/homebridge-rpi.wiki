@@ -6,8 +6,8 @@ By default, Homebridge RPi configures the internal pull-up resister for the GPIO
 Homebridge RPi configures `pigpiod` to send real-time notifications when the GPIO state changes.
 Homebridge RPi debounces the input signal; currently this is hard-coded to 20 msec.
 
-The device is exposed under the HomeKit accessory for the Raspberry Pi,
-as a _Stateless Programmable Switch_ service.
+All buttons devices for the same host are exposed under a single HomeKit accessory,
+each as a separate _Stateless Programmable Switch_ service.
 Through this service, you can configure actions in HomeKit,
 for _Single Press_, _Double Press_, and _Long Press_.
 Apple's Home app shows one tile for all the _Stateless Programmable Switch_ services,
