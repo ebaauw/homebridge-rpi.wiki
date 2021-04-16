@@ -18,4 +18,4 @@ key | type | Description
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
 `pull` | string | The configuration of the internal pull-up/pull-down resistor for the GPIO pin: `off`, `down`, or `up` (default).
-`reversed` | boolean | The device state is reversed, i.e. report the contact detected when the GPIO pin is high instead of low.
+`reversed` | boolean | The device state is reversed, i.e. report the contact detected when the GPIO pin is high instead of on low.
