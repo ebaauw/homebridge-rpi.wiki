@@ -58,11 +58,16 @@ For these devices, like the `blinkt`, Homebridge RPi echoes the state last set.
 This might not be the actual state, when other programmes change the state as well, bypassing Homebridge RPi.
 
 ### Device State
-For input devices, Homebridge RPi configures the corresponding GPIO pin with an internal pull-up resistor.
+For input devices, Homebridge RPi configures the corresponding GPIO pin to use the internal pull-up resistor.
+This is appropriate in most cases, when the GPIO is connected to ground when the sensor detects something.
 This means that the GPIO pin is high by default, and low on input.
 To reverse this logic, set `reversed` in config.json.
-To change the internal resister, set `pull` to `down` for an internal pull-down resistor, or to `off` for none.
-In that case you need to provide an external pull-up or pull-down resistor, or the input would be hanging.
+<br>Set `pull` to `down` to configure the GPIO pin to use the internal pull-down resistor.
+This is appropriate when the GPIO is connected to 3.3V when the sensor detects something.
+Do not ever connect the GPIO to higher voltages, at the pain of frying the GPIO block on the Raspberry Pi.
+As now the GPIO pin is low by default, and high on input, you might need to set `reversed` as well.
+<br>Set `pull` to `off` to configure the GPIO pin without any internal resistor.
+In this case, you (i.c. your sensor) needs to provide an external pull-up or pull-down resistor, or Homebridge RPi will see the input changing continuously.
 
 For output devices, Homebridge RPi maps the device state to off when the corresponding GPIO pin is low; and to on when the pin is high.
 To reverse this logic, set `reversed` in config.json.
