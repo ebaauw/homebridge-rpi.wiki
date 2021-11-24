@@ -32,7 +32,7 @@ Note that this will result in a _Not Supported_ accessory in Apple's Home app.
 
 Homebridge RPi supports the following GPIO-connected devices:
 
-Device    | State | I/O |HomeKit Service(s) | Description
+Device    | State | I/O | HomeKit Service(s) | Description
 --------- | ----- | --- |------- | ----
 [`blinkt`](blinkt-device) | n/a<br>n/a<br>n/a<br> | out<br>out<br>out<br> | _Lightbulb_<br>...<br>_Lightbulb_ | Pimoroni Blink! or compatible.
 [`button`](button-device)  | push | in | _Stateless Programmable Switch_ | Push button.
@@ -41,10 +41,11 @@ Device    | State | I/O |HomeKit Service(s) | Description
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | out<br>in<br>out | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Switch_ | Pimoroni FanShim.
 [`leak`](leak-device) | push | in | _Leak Sensor_ | Water leak sensor.
 [`light`](light-device) | poll | out | _Lightbulb_ | Dimmable light (using PWM).
+[`lock`](lock-device) | push | out | _Lock Mechanism_ | Lock.
 [`motion`](motion-device) | push | in | _Motion Sensor_ | Motion sensor.
 [`servo`](servo-device) | poll | out | _Switch_* | Servo motor.
 [`smoke`](smoke-device) | push | in | _Smoke Sensor_ | Smoke sensor.
-[`switch`](switch-device) | push | out| _Switch_ | Generic on/off device.
+[`switch`](switch-device) | push | out | _Switch_ | Generic on/off device.
 [`valve`](valve-device) | push | out | _Valve_ | Generic valve device.
 
 *) With added _Current Tilt Angle_ and _Target Tilt Angle_ characteristics.
