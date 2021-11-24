@@ -12,6 +12,7 @@
 - [`fanshim` Device](fanshim-device)
 - [`leak` Device](leak-device)
 - [`light` Device](light-device)
+- [`lock` Device](lock-device)
 - [`motion` Device](motion-device)
 - [`servo` Device](servo-device)
 - [`smoke` Device](smoke-device)
