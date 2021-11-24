@@ -28,6 +28,24 @@ To prevent Homebridge RPi from polling the Raspberry Pi altogether, set `hidden`
 With this setting, no _Temperature Sensor_ nor _Smoke Sensor_ service will be exposed.
 Note that this will result in a _Not Supported_ accessory in Apple's Home app.
 
+### USB Power
+Raspberry Pi models with four USB 2.0 ports (the B+, 2B, 3B, and 3B+) support cutting power to the USB ports.
+This might be used to control a USB fan or reading light.
+Note however, that this works on all four ports at the same time, and that this also cuts the power to the LAN port.
+Make sure to enable WiFi on the Pi, before trying this.
+Note that there is no feedback from the Pi to report the actual USB power state.
+
+To control the power to the USB ports from HomeKit, you need to:
+- Set `usbPower` in config.json to expose an _Outlet_ service on the Raspberry Pi accessory;
+- Make sure you have enabled and configured the `pigpiod` service on the local or remote Raspberry Pi, as described in the README under [Local Raspberry Pi Configuration](https://github.com/ebaauw/homebridge-rpi#local-raspberry-pi-configuration) or [Remote Raspberry Pi Configuration](https://github.com/ebaauw/homebridge-rpi#remote-raspberry-pi-configuration);
+- Whitelist the files to control the power to the USB ports, so they can be accessed through `pigpiod`:
+  ```
+  $ sudo sh -c 'cat - >> /opt/pigpio/access' <<+
+  /sys/bus/usb/drivers/usb/unbind w
+  /sys/bus/usb/drivers/usb/bind w
+  +
+  ```
+
 ## GPIO Devices
 
 Homebridge RPi supports the following GPIO-connected devices:
