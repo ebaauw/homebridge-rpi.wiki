@@ -6,7 +6,6 @@ Homebridge RPi configures `pigpiod` to send real-time notifications when the GPI
 
 The device is exposed as a separate HomeKit accessory, with a _Lock Mechanism_ service.
 Through setting _Lock Target State_, you can control the GPIO output from HomeKit.
-Note that the `lock` device doesn't support feedback from the actual lock.
 _Lock Current State_ is updated automatically, 500ms after the _Lock Target State_ has changed.
 
 The `lock` device uses the following config.json keys:
