@@ -17,5 +17,5 @@ key | type | Description
 --- | ---- | -----------
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
-`pulse` | integer | The time (between 20ms and 5000ms) after which the lock is locked automatically.
 `reversed` | boolean | The device state is reversed, i.e. set or report the lock as unlocked when the GPIO state is low instead of high.
+`pulse` | integer | The time (between 20ms and 5000ms) after which the lock is locked automatically.
