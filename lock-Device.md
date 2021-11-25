@@ -8,10 +8,14 @@ The device is exposed as a separate HomeKit accessory, with a _Lock Mechanism_ s
 Through setting _Lock Target State_, you can control the GPIO output from HomeKit.
 _Lock Current State_ is updated automatically, 500ms after the _Lock Target State_ has changed.
 
+Set `pulse` for an electric strike lock.
+With this setting, the lock locks automatically after being unlocked from HomeKit.
+
 The `lock` device uses the following config.json keys:
 
 key | type | Description
 --- | ---- | -----------
 `name` | string | The name for the device in HomeKit.
 `gpio` | integer | The GPIO pin.
-`reversed` | boolean | The device state is reversed, i.e. set or report the lock as closed when the GPIO state is low instead of high.
+`pulse` | integer | The time (between 20ms and 5000ms) after which the lock is locked automatically.
+`reversed` | boolean | The device state is reversed, i.e. set or report the lock as unlocked when the GPIO state is low instead of high.
