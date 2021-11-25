@@ -9,7 +9,7 @@ Through setting _Lock Target State_, you can control the GPIO output from HomeKi
 _Lock Current State_ is updated automatically, 500ms after the _Lock Target State_ has changed.
 
 Set `pulse` for an electric strike lock.
-With this setting, the lock locks automatically after being unlocked from HomeKit.
+With this setting, the lock locks automatically after being unlocked.
 
 The `lock` device uses the following config.json keys:
 
