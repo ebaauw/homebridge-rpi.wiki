@@ -37,7 +37,7 @@ Model | CPU Frequency
 ----- | -------------
 Pi 3B | 1200 MHz
 Pi 3B+ | 1400 MHz (1200 MHz above 60°C)
-Pi 4B | 1500 MHz
+Pi 4B | 1500 MHz (1800 MHz for rev 1.4 on bullseye)
 
 Note that the Pi also reduces the CPU speed to 600 MHz when there's little to no system load.
 
