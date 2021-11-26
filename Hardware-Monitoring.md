@@ -4,8 +4,8 @@ If that doesn't help, the Pi will halt.
 
 If course, you don't want your Pi to reduce the CPU speed, as it severely impacts performance.
 One of the features of Homebridge RPi is to monitor the Pi hardware, so you can check if additional cooling measures are needed.
-Homebridge RPi uses the undocumented `vcgencmd` command-line tool, to get the Pi hardware status.
-So far, I've found the following commands:
+Homebridge RPi uses the [`vcgencmd`](https://www.raspberrypi.com/documentation/computers/os.html#vcgencmd) command-line tool, to get the Pi hardware status.
+I'm using following commands:
 
 Command | Description
 ------- | -----------
