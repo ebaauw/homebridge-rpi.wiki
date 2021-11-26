@@ -21,7 +21,7 @@ $ vcgencmd measure_temp
 temp=55.8'C
 ```
 You want to make sure the CPU temperature stays below 80°C (or 60°C for the Pi 3B+).
-For more info, see [Frequency management and thermal control](https://www.raspberrypi.org/documentation/hardware/raspberrypi/frequency-management.md) on the Raspberry Pi web site.
+For more info, see [Frequency management and thermal control](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#frequency-management-and-thermal-control) on the Raspberry Pi web site.
 
 ### CPU Frequency
 `vcgencmd measure_clock arm` returns the CPU frequency in Hz:
