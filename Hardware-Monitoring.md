@@ -16,8 +16,10 @@ Command | Description
 
 ### CPU Temperature
 `vcgencmd measure_temp` returns the CPU temperature in degrees Celsius, with a 0.1°C resolution:
+```bash
+vcgencmd measure_temp
 ```
-$ vcgencmd measure_temp
+```
 temp=55.8'C
 ```
 You want to make sure the CPU temperature stays below 80°C (or 60°C for the Pi 3B+).
@@ -25,8 +27,10 @@ For more info, see [Frequency Management and Thermal Control](https://www.raspbe
 
 ### CPU Frequency
 `vcgencmd measure_clock arm` returns the CPU frequency in Hz:
+```bash
+vcgencmd measure_clock arm
 ```
-$ vcgencmd measure_clock arm
+```
 frequency(45)=1400000000
 ```
 This is on a Pi 3B+ running at 1400 MHz.
@@ -43,8 +47,10 @@ Note that the Pi also reduces the CPU speed to 600 MHz when there's little to no
 
 ### CPU Voltage
 `vcgencmd measure_volts` reports the CPU voltage in V, with a resolution of 0.1 mV:
+```bash
+vcgencmd measure_volts
 ```
-$ vcgencmd measure_volts
+```
 volt=1.3688V
 ```
 I'm not sure what the voltage is supposed to be, but I typically find the following values:
@@ -57,8 +63,10 @@ Pi 4B | 0.8375 V
 
 ### System Status
 `vcgencmd get_throttled` returns the system status as a bitmap:
+```bash
+vcgencmd get_throttled
 ```
-$ vcgencmd get_throttled
+```
 throttled=0x80000
 ```
 The bitmap contains two words.
