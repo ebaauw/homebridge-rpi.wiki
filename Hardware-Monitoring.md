@@ -5,7 +5,7 @@ If that doesn't help, the Pi will halt.
 If course, you don't want your Pi to reduce the CPU speed, as it severely impacts performance.
 One of the features of Homebridge RPi is to monitor the Pi hardware, so you can check if additional cooling measures are needed.
 Homebridge RPi uses the [`vcgencmd`](https://www.raspberrypi.com/documentation/computers/os.html#vcgencmd) command-line tool, to get the Pi hardware status.
-I'm using following commands:
+It's using following commands:
 
 Command | Description
 ------- | -----------
@@ -15,7 +15,7 @@ Command | Description
 `vcgencmd get_throttled` | Report the system status.
 
 ### CPU Temperature
-`vcgencmd measure_temp` returns the CPU temperature in degrees Celsius, with a 0.1°C resolution:
+The [`measure_temp`](https://www.raspberrypi.com/documentation/computers/os.html#measure_temp) command returns the CPU temperature in degrees Celsius, with a 0.1°C resolution:
 ```bash
 vcgencmd measure_temp
 ```
@@ -26,7 +26,7 @@ You want to make sure the CPU temperature stays below 80°C (or 60°C for the Pi
 For more info, see [Frequency Management and Thermal Control](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#frequency-management-and-thermal-control).
 
 ### CPU Frequency
-`vcgencmd measure_clock arm` returns the CPU frequency in Hz:
+The [`measure_clock arm`](https://www.raspberrypi.com/documentation/computers/os.html#measure_clock-clock) returns the CPU frequency in Hz:
 ```bash
 vcgencmd measure_clock arm
 ```
@@ -46,7 +46,7 @@ Pi 4B | 1500 MHz (1800 MHz for rev 1.4 on bullseye)
 Note that the Pi also reduces the CPU speed to 600 MHz when there's little to no system load.
 
 ### CPU Voltage
-`vcgencmd measure_volts` reports the CPU voltage in V, with a resolution of 0.1 mV:
+The [`measure_volts`](https://www.raspberrypi.com/documentation/computers/os.html#measure_volts-block) reports the CPU voltage in V, with a resolution of 0.1 mV:
 ```bash
 vcgencmd measure_volts
 ```
@@ -62,7 +62,7 @@ Pi 3B+ | 1.3688 V
 Pi 4B | 0.8375 V
 
 ### System Status
-`vcgencmd get_throttled` returns the system status as a bitmap:
+The [`get_throttled`](https://www.raspberrypi.com/documentation/computers/os.html#get_throttled) returns the system status as a bitmap:
 ```bash
 vcgencmd get_throttled
 ```
