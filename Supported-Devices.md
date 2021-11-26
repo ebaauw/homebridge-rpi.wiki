@@ -39,8 +39,11 @@ To control the power to the USB ports from HomeKit, you need to:
 - Set `usbPower` in config.json to expose an _Outlet_ service on the Raspberry Pi accessory;
 - Make sure you have enabled and configured the `pigpiod` service on the local or remote Raspberry Pi, as described in the README under [Local Raspberry Pi Configuration](https://github.com/ebaauw/homebridge-rpi#local-raspberry-pi-configuration) or [Remote Raspberry Pi Configuration](https://github.com/ebaauw/homebridge-rpi#remote-raspberry-pi-configuration);
 - Whitelist the files to control the power to the USB ports, so they can be accessed through `pigpiod`:
-  ```
-  $ sudo sh -c 'cat - >> /opt/pigpio/access' <<+
+  ```bash
+  sudo sh -c 'cat - > /opt/pigpio/access' <<+
+  /proc/cpuinfo r
+  /tmp/getState.json r
+  /sys/class/leds/led1/brightness w
   /sys/bus/usb/drivers/usb/unbind w
   /sys/bus/usb/drivers/usb/bind w
   +
