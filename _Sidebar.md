@@ -8,6 +8,7 @@
 - [`blinkt` Device](blinkt-device)
 - [`button` Device](button-device)
 - [`contact` Device](contact-device)
+- [`dht` Device](dht-device)
 - [`doorbell` Device](doorbell-device)
 - [`fanshim` Device](fanshim-device)
 - [`leak` Device](leak-device)
