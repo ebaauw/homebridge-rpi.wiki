@@ -43,20 +43,20 @@ If it reports another number, something went wrong.
 Homebridge RPi should see the sensor data, even when the sensor is triggered by another progrem.
 The Homebridge log should see the following debug messages:
 ```
-[8/26/2022, 2:14:18 PM] [RPi] pi10 Dht Temperature: gpio 17: t: 25.4, h: 51.6
-[8/26/2022, 2:14:18 PM] [RPi] pi10 Dht Temperature: set Last Updated from "Fri Aug 26 2022 14:14:06" to "Fri Aug 26 2022 14:14:18"
+[9/25/2022, 5:31:07 PM] [RPi] pi10 Dht Temperature: gpio 23: DHTxx: temperature: 21.9, humidity: 49.8
+[9/25/2022, 5:31:07 PM] [RPi] pi10 Dht Temperature: set Last Updated from "Sun Sep 25 2022 17:30:52" to "Sun Sep 25 2022 17:31:07"
 ```
 
 When Homebridge RPi triggers the sensor, the Homebridge log shows the following debug messages:
 ```
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command WRITE (4) 17 0 ""
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command WRITE (4) => 0
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command MODES (0) 17 0 ""
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command MODES (0) => 0
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command PUD (2) 17 2 ""
-[8/26/2022, 2:17:36 PM] [RPi] pi10: command PUD (2) => 0
-[8/26/2022, 2:17:36 PM] [RPi] pi10 Dht Temperature: gpio 17: t: 25.4, h: 51.6
-[8/26/2022, 2:17:36 PM] [RPi] pi10 Dht Temperature: set Last Updated from "Fri Aug 26 2022 14:16:36" to "Fri Aug 26 2022 14:17:36"
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command WRITE (4) 23 0 ""
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command WRITE (4) => 0
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command MODES (0) 23 0 ""
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command MODES (0) => 0
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command PUD (2) 23 2 ""
+[9/25/2022, 5:31:07 PM] [RPi] pi10: command PUD (2) => 0
+[9/25/2022, 5:31:07 PM] [RPi] pi10 Dht Temperature: gpio 23: DHTxx: temperature: 21.9, humidity: 49.8
+[9/25/2022, 5:31:07 PM] [RPi] pi10 Dht Temperature: set Last Updated from "Sun Sep 25 2022 17:30:52" to "Sun Sep 25 2022 17:31:07"
 ```
 
-Set _Log Level_ to 3 (on the accessory for the Pi) to see verbose debug messages of the GPIO flips:
+Set _Log Level_ to 3 (on the accessory for the Pi) to see verbose debug messages of the GPIO state changes.
