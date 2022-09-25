@@ -4,7 +4,7 @@ A `doorbell` device exposes a door bell connected to a GPIO pin.
 Homebridge RPi configures the GPIO pin for input.
 By default, Homebridge RPi configures the internal pull-up resister for the GPIO pin.
 Homebridge RPi configures `pigpiod` to send real-time notifications when the GPIO state changes.
-Homebridge RPi debounces the input signal; currently this is hard-coded to 20 msec.
+Homebridge RPi debounces the input signal.
 
 The device is exposed as a separate HomeKit accessory, with a _Doorbell_ service.
 Home and Siri only support a _Doorbell_ service on a video doorbell accessory, so this accessory is somewhat weird.
@@ -26,3 +26,4 @@ key | type | Description
 `gpio` | integer | The GPIO pin.
 `pull` | string | The configuration of the internal pull-up/pull-down resistor for the GPIO pin: `off`, `down`, or `up` (default).
 `reversed` | boolean | The device state is reversed, i.e. report the door bell as pressed when the GPIO pin is high instead of on low.
+`debounceTimeout` | integer | Time in ms to ignore state changes after initial change.  Default 20ms.
