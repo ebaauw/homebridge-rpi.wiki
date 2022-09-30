@@ -6,10 +6,16 @@ By default, Homebridge RPi configures the internal pull-up resister for the GPIO
 Homebridge RPi configures `pigpiod` to send real-time notifications when the GPIO state changes.
 Homebridge RPi debounces the input signal.
 
-All buttons devices for the same host are exposed under a single HomeKit accessory,
+The device is exposed to HomeKit as a _Stateless Programmable Switch_ service.
+By default, the switch supports _Single Press_, _Double Press_, and _Long Press_ events.
+The _Double Press_ events can be disabled, by setting `DoublePressTimeout` to 0.
+The _Long Press_ events can be disabled, by setting `LongPressTimeout` to 0.
+Disabling both _Double Press_ and _Long Press_ improves the responsiveness of _Single Press_, as Homebridge RPi no longer has to wait for the button to be released or pressed again.
+
+All `button` and `rocker` devices for the same host are exposed under a single HomeKit accessory,
 each as a separate _Stateless Programmable Switch_ service.
 Through this service, you can configure actions in HomeKit,
-for _Single Press_, _Double Press_, and _Long Press_.
+for _Single Press_, _Double Press_, and/or _Long Press_.
 Apple's Home app shows one tile for all the _Stateless Programmable Switch_ services,
 with a separate _Button_ section per service in the _Configuration_ screen to configure the actions.
 Note that you need a [home hub](https://support.apple.com/en-us/HT207057) for this.
