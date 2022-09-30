@@ -15,6 +15,7 @@
 - [`light` Device](light-device)
 - [`lock` Device](lock-device)
 - [`motion` Device](motion-device)
+- [`rocker` Device](rocker-device)
 - [`servo` Device](servo-device)
 - [`smoke` Device](smoke-device)
 - [`switch` Device](switch-device)
