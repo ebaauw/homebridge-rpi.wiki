@@ -6,8 +6,8 @@ By default, Homebridge RPi configures the internal pull-up resister for the GPIO
 Homebridge RPi configures `pigpiod` to send real-time notifications when the GPIO state changes.
 Homebridge RPi debounces the input signal.
 
-A `rocker` device is exposed to HomeKit as a _Stateless Programmable Switch_ service.
-The switch issues a _Single Press_ each time the rocker is flipped.
+The device is exposed to HomeKit as a _Stateless Programmable Switch_ service.
+The switch issues a _Single Press_ event, each time the rocker is flipped.
 
 All `button` and `rocker` devices for the same host are exposed under a single HomeKit accessory,
 each as a separate _Stateless Programmable Switch_ service.
