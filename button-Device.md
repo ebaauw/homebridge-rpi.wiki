@@ -10,7 +10,7 @@ The device is exposed to HomeKit as a _Stateless Programmable Switch_ service.
 By default, the switch supports _Single Press_, _Double Press_, and _Long Press_ events.
 The _Double Press_ events can be disabled, by setting `DoublePressTimeout` to 0.
 The _Long Press_ events can be disabled, by setting `LongPressTimeout` to 0.
-Disabling both _Double Press_ and _Long Press_ improves the responsiveness of _Single Press_, as Homebridge RPi no longer has to wait for the button to be released or pressed again.
+Disabling both _Double Press_ and _Long Press_ improves the responsiveness of _Single Press_, as Homebridge RPi no longer needs to wait for the button to be released or pressed again, before issuing _Single Press_.
 
 All `button` and `rocker` devices for the same host are exposed under a single HomeKit accessory,
 each as a separate _Stateless Programmable Switch_ service.
