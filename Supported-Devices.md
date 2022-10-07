@@ -65,6 +65,7 @@ Device    | State | I/O | HomeKit Service(s) | Description
 [`light`](light-device) | poll | out | _Lightbulb_ | Dimmable light (using PWM).
 [`lock`](lock-device) | push | out | _Lock Mechanism_ | Lock.
 [`motion`](motion-device) | push | in | _Motion Sensor_ | Motion sensor.
+[`p9813`](p9813-device) | n/a<br>n/a<br>n/a<br> | out<br>out<br>out<br> | _Lightbulb_<br>...<br>_Lightbulb_ | Chain of P9813 LED Controllers.
 [`servo`](servo-device) | poll | out | _Switch_* | Servo motor.
 [`smoke`](smoke-device) | push | in | _Smoke Sensor_ | Smoke sensor.
 [`switch`](switch-device) | push | out | _Switch_ | Generic on/off device.
