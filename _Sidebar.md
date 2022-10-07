@@ -15,6 +15,7 @@
 - [`light` Device](light-device)
 - [`lock` Device](lock-device)
 - [`motion` Device](motion-device)
+- [`p9813` Device](p9813-device)
 - [`rocker` Device](rocker-device)
 - [`servo` Device](servo-device)
 - [`smoke` Device](smoke-device)
