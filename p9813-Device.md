@@ -1,7 +1,7 @@
 ### `p9813` Device
 
 A `p9813` device exposes a chain of P9813 LED controllers, like the
-[Grove Chainable LED v2](https://github.com/Seeed-Studio/Grove_Chainable_RGB_LED)(https://shop.pimoroni.com/products/blinkt).
+[Grove Chainable LED v2](https://github.com/Seeed-Studio/Grove_Chainable_RGB_LED).
 These devices two GPIO pins: one for the clock signal and one for the data signal.
 These devices can be chained, by connecting the output signals of the previous controller to the input signals of the next.
 The LED(s) connected to each controller can be controlled independently, but all LEDs connected to the same controller are controlled collectively.
