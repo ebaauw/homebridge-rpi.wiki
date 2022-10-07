@@ -2,9 +2,9 @@
 
 A `p9813` device exposes a chain of P9813 LED controllers, like the
 [Grove Chainable LED v2](https://github.com/Seeed-Studio/Grove_Chainable_RGB_LED).
-These devices two GPIO pins: one for the clock signal and one for the data signal.
+These devices use two GPIO pins: one for the clock signal and one for the data signal.
 These devices can be chained, by connecting the output signals of the previous controller to the input signals of the next.
-The LED(s) connected to each controller can be controlled independently, but all LEDs connected to the same controller are controlled collectively.
+The LED(s) connected to different controllers can be controlled independently, but the LEDs connected to the same controller are controlled collectively.
 Homebridge RPi configures the GPIOs for output.
 Note that the actual state of the LEDs cannot be obtained.
 Homebridge RPi does _not_ monitor the GPIO pins to see whether any other application is controlling the LED.
@@ -21,4 +21,4 @@ key | type | default | Description
 `name` | string | | The name for the device in HomeKit.
 `gpioClock` | integer | | The GPIO pin for the clock signal.
 `gpioData` | integer | | The GPIO pin for the data signal.
-`nLeds` | integer | 1 | The number of LEDs.
+`nLeds` | integer | 1 | The number of LED controllers in the chain.
