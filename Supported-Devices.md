@@ -57,6 +57,7 @@ Device    | State | I/O | HomeKit Service(s) | Description
 --------- | ----- | --- |------- | ----
 [`blinkt`](blinkt-device) | n/a<br>n/a<br>n/a<br> | out<br>out<br>out<br> | _Lightbulb_<br>...<br>_Lightbulb_ | Pimoroni Blink! or compatible.
 [`button`](button-device)  | push | in | _Stateless Programmable Switch_ | Push button.
+[`carbonmonoxide`](carbonmonoxide-device) | push | in | _Carbon Monoxide Sensor_ | CO sensor.
 [`contact`](contact-device) | push | in | _Contact Sensor_ | Contact sensor.
 [`dht`](dht-device) | pull | in | _Temperature Sensor_<br>_Humidity Sensor_ | DHTxx temperature/humidity sensor.
 [`doorbell`](doorbell-device) | push | in | _Doorbell_ | Door bell.
