@@ -7,6 +7,7 @@
 **[Supported Devices](Supported-Devices)**
 - [`blinkt` Device](blinkt-device)
 - [`button` Device](button-device)
+- [`carbonmonoxide` Device](carbonmonoxide-device)
 - [`contact` Device](contact-device)
 - [`dht` Device](dht-device)
 - [`doorbell` Device](doorbell-device)
