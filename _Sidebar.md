@@ -12,6 +12,7 @@
 - [`dht` Device](dht-device)
 - [`doorbell` Device](doorbell-device)
 - [`fanshim` Device](fanshim-device)
+- [`garage` Device](garage-device)
 - [`leak` Device](leak-device)
 - [`light` Device](light-device)
 - [`lock` Device](lock-device)
