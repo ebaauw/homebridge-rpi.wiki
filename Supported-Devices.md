@@ -62,6 +62,7 @@ Device    | State | I/O | HomeKit Service(s) | Description
 [`dht`](dht-device) | pull | in | _Temperature Sensor_<br>_Humidity Sensor_ | DHTxx temperature/humidity sensor.
 [`doorbell`](doorbell-device) | push | in | _Doorbell_ | Door bell.
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | out<br>in<br>out | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Switch_ | Pimoroni FanShim.
+[`garage`](garage-device) | push | out | _Garage Door Opener_ | Garage door.
 [`leak`](leak-device) | push | in | _Leak Sensor_ | Water leak sensor.
 [`light`](light-device) | poll | out | _Lightbulb_ | Dimmable light (using PWM).
 [`lock`](lock-device) | push | out | _Lock Mechanism_ | Lock.
