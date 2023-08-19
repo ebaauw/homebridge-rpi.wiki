@@ -16,7 +16,7 @@ By setting `noPowerLed` in config.json, the _Lightbulb_ service can be suppresse
 ### Polling
 
 A Raspberry Pi contains internal sensors for CPU temperature, frequency, voltage.
-These sensors are read using the `vcgencmd` command, see [Hardware Monitoring](../Hardware-Monitoring).
+These sensors are read using the `vcgencmd` command, see [Hardware Monitoring](https://github.com/ebaauw/homebridge-rpi/wiki/Hardware-Monitoring).
 For the local Raspberry Pi, Homebridge RPi simply executes this command periodically.
 Note that the user running Homebridge needs to be a member of the `video` group, to be allowed to run `vcgencmd`.
 
