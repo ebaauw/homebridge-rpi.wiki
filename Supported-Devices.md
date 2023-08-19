@@ -43,7 +43,7 @@ To control the power to the USB ports from HomeKit, you need to:
   sudo sh -c 'cat - > /opt/pigpio/access' <<+
   /proc/cpuinfo r
   /tmp/getState.json r
-  /sys/class/leds/led1/brightness w
+  /sys/class/leds/PWR/brightness w
   /sys/bus/usb/drivers/usb/unbind w
   /sys/bus/usb/drivers/usb/bind w
   +
