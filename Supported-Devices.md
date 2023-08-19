@@ -97,4 +97,4 @@ In this case, you (i.c. your sensor) needs to provide an external pull-up or pul
 For output devices, Homebridge RPi maps the device state to off when the corresponding GPIO pin is low; and to on when the pin is high.
 To reverse this logic, set `reversed` in config.json.
 In this case, you might want to set the pin to high when the Raspberry Pi boots, so the device is off by default.
-This is best done in through [GPIO Control in `/boot/config.txt`](https://www.raspberrypi.org/documentation/configuration/config-txt/gpio.md).
+This is best done in through [GPIO Control in `/boot/config.txt`](https://www.raspberrypi.com/documentation/computers/config_txt.html#gpio-control).
