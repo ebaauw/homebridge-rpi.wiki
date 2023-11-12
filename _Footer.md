@@ -1,2 +1,2 @@
-[Home](Home) | [Hardware Monitoring](Hardware-Monitoring) | [Raspberry Pi UPS](Raspberry-Pi-UPS)
+[Home](Home) | [Hardware Monitoring](Hardware-Monitoring) | [Raspberry Pi UPS](Raspberry-Pi-UPS) | [Raspberry Pi 5](https://github.com/ebaauw/homebridge-rpi/wiki/Raspberry-Pi-5)
  | [Supported Devices](Supported-Devices)
