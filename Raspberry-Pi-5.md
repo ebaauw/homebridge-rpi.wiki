@@ -9,7 +9,7 @@ The Pi 5 has a single multicoloured LED that combines the power and activity LED
 The LED cannot be controlled (turned on or off).
 
 ### Power Button
-I have yet
+I have yet to find a way to expose it, if at all possible.
 
 ### USB power
 Like the Pi 4B, the Pi 5 has no support for cutting power to the USB ports.
@@ -35,6 +35,9 @@ Consequently, [`pigpio`](https://abyz.me.uk/rpi/pigpio/) no longer works.
 [`lg`](http://abyz.me.uk/lg/index.html) looks promising as alternative, but I still have to look into that.
 The `rgpiod` daemon is distributed with Pi OS Bookworm, but not with previous versions of Pi OS.
 Also the `rgs` command-line utility is unavailable for installation through `apt` and needs to be compiled from sources.
+
+### RasPiKey
+I haven't been able to run 64-but Raspberry Pi OS bookworm from a RasPiKey, see https://www.uugear.com/forums/technial-support-discussion/raspikey-on-raspberry-pi-5/#post-328.
 
 ## Software
 The Pi 5 requires Raspberry Pi OS [Bookworm](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/).
