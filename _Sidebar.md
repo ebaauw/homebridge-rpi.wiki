@@ -15,6 +15,7 @@
 - [`contact` Device](contact-device)
 - [`dht` Device](dht-device)
 - [`doorbell` Device](doorbell-device)
+- [`fan` Device](fan-device)
 - [`fanshim` Device](fanshim-device)
 - [`garage` Device](garage-device)
 - [`leak` Device](leak-device)
