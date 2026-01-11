@@ -57,7 +57,7 @@ $LG_USER=y
 [shell]
 $LG_USER=y
 +++
-sudo sh -c "echo 'homebridge-rpi=$LG_PASS' > /var/lib/rgpiod/.lg_secret"
+sudo sh -c "echo '$LG_USER=$LG_PASS' > /var/lib/rgpiod/.lg_secret"
 sudo systemctl restart rgpiod
 ```
 After this, `rpi info` should work.
