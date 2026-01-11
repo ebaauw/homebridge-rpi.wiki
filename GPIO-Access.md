@@ -24,6 +24,9 @@ It uses the port to determine to which daemon to connect; when no port has been 
 
 In summary: for Homebridge RPi v2, you want to use `lg`, unless running Pi OS v11 (bookworm) or earlier.
 
+- [Install and Configure `rgpiod`](Install-and-Configure-%60rgpiod%60)
+- [Install and Configure `pigpiod`](Install-and-Configure-%60pigpiod%60)
+
 ## Install and Configure `rgpiod`
 
 ### Installation
