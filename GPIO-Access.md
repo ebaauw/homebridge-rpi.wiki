@@ -10,7 +10,7 @@ This also has the advantage that Homebridge RPi can run on any Homebridge suppor
 Unfortunately, there are two versions of this system service.
 While offering similar functions, they provide a different interface and support different hardware and software.
 In summary:
-- For Homebridge RPi v2, you want to [Install and Configure `lg`](Install-and-Configure-%60rgpiod%60), unless your Raspberry Pi is running Raspberry Pi OS v11 (bookworm) or earlier.
+- For Homebridge RPi v2, you want to [Install and Configure `lg`](Install-and-Configure-%60rgpiod%60), unless your Raspberry Pi is running Raspberry Pi OS v11 (bulleye) or earlier.
 - For Homebridge RPi v1, you need to [Install and Configure `pigpio`](Install-and-Configure-%60pigpiod%60), without support for the Raspberry Pi 5 (and later) nor for Rapberry Pi OS v13 (trixie) or later.
 
 ## Details
