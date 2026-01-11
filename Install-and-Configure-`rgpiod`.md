@@ -7,7 +7,7 @@ sudo apt install rgpiod rgpio-tools
 ```
 After this, `rgs lgv` should work.
 
-On Raspberry Pi OS v11 (bullseye) and earlier, you could download, compile and install `lg`, using [these instructions](https://abyz.me.uk/rpi/pigpio/download.html).
+On Raspberry Pi OS v11 (bullseye) and earlier, you could download, compile and install `lg`, using [these instructions](https://abyz.me.uk/lg/download.html).
 However, this is not for the faint-hearted and requires manual setup of the `rgpiod` service.
 
 ## Configuration
