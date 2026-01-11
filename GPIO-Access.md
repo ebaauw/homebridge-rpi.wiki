@@ -1,5 +1,8 @@
 Homebridge RPi doesn't access the GPIO hardware directly.
 Instead, it talks to a system service (a daemon) on the Raspberry Pi, which in turn interacts with the GPIO pins.
+In addition to accessing the GPIO hardware, the service provides access to files and scripts.
+Homebridge RPi uses these features to monitor remotely Raspberry Pi hardware and OS.
+
 Unfortunately, there are two versions of this service.
 While offering similar functions, they provide a different interface and support different hardware and software.
 
