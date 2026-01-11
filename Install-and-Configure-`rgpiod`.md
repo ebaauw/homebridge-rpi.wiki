@@ -12,7 +12,8 @@ However, this is not for the faint-hearted and requires manual setup of the `rgp
 ## Configuration
 
 ### Enable Remote Access and Access Control
-Homebridge RPi and `rpi` will work with an unsecured `rgpiod`, but it is recommended to enable access control.
+Homebridge RPi and `rpi` will work with an unsecured `rgpiod`, but it is recommended to enable access control,
+espicially when remote access is enabled.
 When enabled, a client needs to authenticate to `rgpiod` using a user and password.
 
 The user and password used by Homebridge RPi can be specified per host in `config.json`.
