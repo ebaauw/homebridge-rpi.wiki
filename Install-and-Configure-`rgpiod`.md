@@ -1,5 +1,5 @@
 ## Installation
-The `rgpiod` daemon of the `lg` package is part of the Raspberry Pi OS distribution since v12 (bookworm), but not installed by default.
+The `rgpiod` daemon of the `lg` package has been part of the Raspberry Pi OS distribution since v12 (bookworm), but not installed by default.
 To install it, issue:
 ```bash
 sudo apt install rgpiod rgpio-tools
