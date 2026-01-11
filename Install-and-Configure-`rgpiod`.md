@@ -69,7 +69,7 @@ This script needs to be installed to the `rgpiod` CGI directory `/var/lib/rgpiod
 sudo mkdir /var/lib/rgpiod/cgi
 sudo sh -c 'cat > /var/lib/rgpiod/cgi/getState' <<'+++'
 #!/bin/bash
-# homebridge-rpi/opt/pigpio/cgi/getState
+# homebridge-rpi/var/lib/rgpiod/cgi/getState
 # Copyright © 2019-2026 Erik Baauw.  All rights reserved.
 #
 # Homebridge plugin for Raspberry Pi.
