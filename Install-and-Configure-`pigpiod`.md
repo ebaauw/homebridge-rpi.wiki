@@ -1,5 +1,5 @@
 ## Installation
-The `pigpiod` daemon of the `pigpio` package was part of the Raspberry Pi OS distribution until v12 (bookworm).
+The `pigpiod` daemon of the [`pigpio`](https://github.com/joan2937/pigpio) package was part of the Raspberry Pi OS distribution until v12 (bookworm).
 It should be installed and enabled automatically.
 To verifiy, run `pigs hwver`.
 
