@@ -14,7 +14,7 @@ However, this is not for the faint-hearted and requires manual setup of the `rgp
 ### Enable Remote Access and Access Control
 Homebridge RPi and `rpi` will work with an unsecured `rgpiod`, but it is recommended to enable access control,
 espicially when remote access is enabled.
-When access control is enabled, a client needs to authenticate to `rgpiod` using a user and password.
+When access control is enabled, a client needs to authenticate to `rgpiod` with a user and password.
 
 The user and password used by Homebridge RPi can be specified per host in `config.json`.
 The user and password used by `rpi` can be specified on the command line, using `-U` and `-P`.
@@ -33,7 +33,7 @@ The permissions for the user need to be specified in the `permits` file in the `
 The password needs to be specified in the `.lg_secret` file in the same directory.
 See [Permissions](https://abyz.me.uk/lg/permits.html) for details.
 
-The following code changes the default file, and overwrite the permissions and passwords:
+The following code changes the default file, and overwrites the permissions and passwords:
 ```bash
 sudo sed -i -e 's/^DAEMON_OPTS="-l"$/#&/' -e 's/#\(DAEMON_OPTS="-x"$\)/\1/' /etc/default/rgpiod
 sudo sh -c 'cat - > /var/lib/rgpiod/permits' <<+++
