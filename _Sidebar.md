@@ -1,5 +1,9 @@
 **[Home](Home)**
 
+**[GPIO Access](GPIO-Access)
+- [Install and Configure `rgpiod`](Install-and-Configure-%60rgpiod%60)
+- [Install and Configure `pigpiod`](Install-and-Configure-%60pigpiod%60)
+
 **[Hardware Monitoring](Hardware-Monitoring)**
 
 **[Raspberry Pi OS Monitoring](Raspberry-Pi-OS-Monitoring)**
