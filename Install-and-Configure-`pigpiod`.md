@@ -43,6 +43,7 @@ sudo sh -c 'cat - > /opt/pigpiod/access' <<+++
 /sys/bus/usb/drivers/usb/unbind w
 /sys/bus/usb/drivers/usb/bind w
 +++
+sudo systemctl daemon-reload
 sudo systemctl restart pigpiod
 ```
 After this, `rpi info` should work.
