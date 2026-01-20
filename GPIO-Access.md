@@ -24,6 +24,15 @@ Homebridge RPi v1 works exclusively with `pigpio`.
 Homebridge RPi v2 works with both `lg` and `pigpio`.
 It uses the port to determine to which service to connect; when no port has been specified, it defaults to `lg`.
 
+Note that `pigpio` allows shared access to GPIOs; i.e. different processes can access a GPIO in use by Homebridge RPi.
+However, `lg` claims GPIOs exclusively, i.e. another process cannot claim a GPIO in use by Homebridge RPi.
+Trying so results in a "-97 GPIO busy" error.
+As a consequence, `lg` doesn't support reading nor event notifications on GPIOs claimed for output.
+While it's technically possible to update an GPIO claimed for output by `lg` through `pigpio`, there is no way to see the changed state in `lg`.
+
+Note that `lg` uses software timing for PWM and servo pulses, where `pigpio` uses hardware timing.
+A note in the `lg` documentation warns about the use of software timed servo pulses:
+> I would only use software timed servo pulses for testing purposes. The timing jitter will cause the servo to fidget. This may cause it to overheat and wear out prematurely.
 
 The following table compares `lg` versus `pigpio`.
 
@@ -40,5 +49,7 @@ Raspberry Pi OS v11 (bullseye)<br>_(and earlier)_ | no | yes
 Homebridge RPi v2 | yes* | yes
 Homebridge RPi v1 | no | yes
 Setup Instructions | [Install and Configure `rgpiod`](Install-and-Configure-%60rgpiod%60) | [Install and Configure `pigpiod`](Install-and-Configure-%60pigpiod%60)
+GPIO access | exclusive | shared
+PWM timing | software | hardware
 
  *Work in progress
