@@ -46,10 +46,8 @@ Raspberry Pi 4B<br>_(and earlier)_ | yes | yes
 Raspberry Pi OS v13 (trixie)<br>_(and later)_ | yes | no
 Raspberry Pi OS v12 (bookworm) | yes | yes
 Raspberry Pi OS v11 (bullseye)<br>_(and earlier)_ | no | yes
-Homebridge RPi v2 | yes* | yes
+Homebridge RPi v2 | yes | yes
 Homebridge RPi v1 | no | yes
 Setup Instructions | [Install and Configure `rgpiod`](Install-and-Configure-%60rgpiod%60) | [Install and Configure `pigpiod`](Install-and-Configure-%60pigpiod%60)
 GPIO access | exclusive | shared
 PWM timing | software | hardware
-
- *Work in progress
