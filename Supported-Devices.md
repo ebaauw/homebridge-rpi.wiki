@@ -59,22 +59,23 @@ Device    | State | I/O | HomeKit Service(s) | Description
 [`button`](button-device)  | push | in | _Stateless Programmable Switch_ | Push button.
 [`carbonmonoxide`](carbonmonoxide-device) | push | in | _Carbon Monoxide Sensor_ | CO sensor.
 [`contact`](contact-device) | push | in | _Contact Sensor_ | Contact sensor.
-[`dht`](dht-device) | pull | in | _Temperature Sensor_<br>_Humidity Sensor_ | DHTxx temperature/humidity sensor.
+[`dht`](dht-device) | poll | in/out | _Temperature Sensor_<br>_Humidity Sensor_ | DHTxx temperature/humidity sensor.
 [`doorbell`](doorbell-device) | push | in | _Doorbell_ | Door bell.
-[`fan`](fan-device) | poll | out | _Fan_ | Speed-controlled fan (using PWM).
+[`fan`](fan-device) | poll* | out | _Fan_ | Speed-controlled fan (using PWM).
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | out<br>in<br>out | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Switch_ | Pimoroni FanShim.
-[`garage`](garage-device) | push | out | _Garage Door Opener_ | Garage door.
+[`garage`](garage-device) | push* | out | _Garage Door Opener_ | Garage door.
 [`leak`](leak-device) | push | in | _Leak Sensor_ | Water leak sensor.
-[`light`](light-device) | poll | out | _Lightbulb_ | Dimmable light (using PWM).
-[`lock`](lock-device) | push | out | _Lock Mechanism_ | Lock.
+[`light`](light-device) | poll* | out | _Lightbulb_ | Dimmable light (using PWM).
+[`lock`](lock-device) | push* | out | _Lock Mechanism_ | Lock.
 [`motion`](motion-device) | push | in | _Motion Sensor_ | Motion sensor.
 [`p9813`](p9813-device) | n/a<br>n/a<br>n/a<br> | out<br>out<br>out<br> | _Lightbulb_<br>...<br>_Lightbulb_ | Chain of P9813 LED Controllers.
-[`servo`](servo-device) | poll | out | _Switch_* | Servo motor.
+[`servo`](servo-device) | poll* | out | _Switch_+ | Servo motor.
 [`smoke`](smoke-device) | push | in | _Smoke Sensor_ | Smoke sensor.
-[`switch`](switch-device) | push | out | _Switch_ | Generic on/off device.
-[`valve`](valve-device) | push | out | _Valve_ | Generic valve device.
+[`switch`](switch-device) | push* | out | _Switch_ | Generic on/off device.
+[`valve`](valve-device) | push* | out | _Valve_ | Generic valve device.
 
-*) With added _Current Tilt Angle_ and _Target Tilt Angle_ characteristics.
+*) `lg` doesn't support shared access to (output) GPIOs, so the state reflects the last state set through Homebridge RPi.<br>
++) With added _Current Tilt Angle_ and _Target Tilt Angle_ characteristics.
 
 `pigpiod` monitors the state of the GPIO pins, sending notifications on state changes.
 For the binary devices, Homebridge RPi subscribes to these notifications.
