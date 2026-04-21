@@ -20,7 +20,7 @@ When access control is enabled, a client needs to authenticate to `rgpiod` with 
 The user and password used by Homebridge RPi can be specified per host in `config.json`.
 The user and password used by `rpi` can be specified on the command line, using `-U` and `-P`.
 Alternatively, these can be specified through the `$LG_USER` and `$LG_PASS` environment variables.
-If none are specified, the user defaults to `homebridge-rpi` and the password default to empty.
+If none are specified, the user defaults to `homebridge-rpi` and the password defaults to empty.
 Note that unlike `rgs`, neither Homebridge RPi nor `rpi` use `~/.lg_secret`.
 ```bash
 export LG_USER=homebridge-rpi
