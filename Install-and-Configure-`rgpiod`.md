@@ -25,6 +25,8 @@ Note that unlike `rgs`, neither Homebridge RPi nor `rpi` use `~/.lg_secret`.
 ```bash
 export LG_USER=homebridge-rpi
 export LG_PASS=MySecretPassword
+echo "${LG_USER}:${LG_PASS}" > ~/.lg_secret
+chmod 600 ~/.lg_secret
 ```
 On the server side, `rgpiod` needs to be started with `-x` (to enable access control) and without `-l` (so that remote connections are enabled).
 See [The rgpiod daemon](https://abyz.me.uk/lg/rgpiod.html) for details.
