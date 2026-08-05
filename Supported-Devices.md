@@ -60,7 +60,7 @@ Device    | State | I/O | HomeKit Service(s) | Description
 [`carbonmonoxide`](carbonmonoxide-device) | push | in | _Carbon Monoxide Sensor_ | CO sensor.
 [`contact`](contact-device) | push | in | _Contact Sensor_ | Contact sensor.
 [`dht`](dht-device) | poll | in/out | _Temperature Sensor_<br>_Humidity Sensor_ | DHTxx temperature/humidity sensor.
-[`ds18b20`])ds18b20-device | poll | in | _Temperature Sensor_ | DS18B20 temperature sensor.
+[`ds18b20`](ds18b20-device) | poll | in | _Temperature Sensor_ | DS18B20 temperature sensor.
 [`doorbell`](doorbell-device) | push | in | _Doorbell_ | Door bell.
 [`fan`](fan-device) | poll* | out | _Fan_ | Speed-controlled fan (using PWM).
 [`fanshim`](fanshim-device) | n/a<br>push<br>push | out<br>in<br>out | _Lightbulb_<br>_Stateless Programmable Switch_<br>_Switch_ | Pimoroni FanShim.
