@@ -19,6 +19,7 @@
 - [`contact` Device](contact-device)
 - [`dht` Device](dht-device)
 - [`doorbell` Device](doorbell-device)
+- [`ds18b20` Device](ds18b20-device)
 - [`fan` Device](fan-device)
 - [`fanshim` Device](fanshim-device)
 - [`garage` Device](garage-device)
