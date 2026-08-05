@@ -42,6 +42,7 @@ sudo sh -c 'cat - > /opt/pigpiod/access' <<+++
 /sys/class/leds/PWR/brightness w
 /sys/bus/usb/drivers/usb/unbind w
 /sys/bus/usb/drivers/usb/bind w
+/sys/bus/w1/devices/28-*/temperature r
 +++
 sudo systemctl daemon-reload
 sudo systemctl restart pigpiod
