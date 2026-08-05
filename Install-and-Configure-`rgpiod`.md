@@ -45,7 +45,8 @@ $LG_USER=/tmp/getState.json r:\
 /proc/cpuinfo r:\
 /sys/devices/platform/cooling_fan/hwmon/hwmon*/pwm1 u:\
 /sys/class/leds/PWR/brightness u:\
-/sys/bus/usb/drivers/usb/*bind u
+/sys/bus/usb/drivers/usb/*bind u:\
+/sys/bus/w1/devices/28-*/temperature r
 
 [gpio]
 $LG_USER=*.*
