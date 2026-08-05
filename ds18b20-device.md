@@ -34,4 +34,4 @@ Instead, it reads the sensor value from `/sys/bus/w1/devices/28-`_nnnnnnnnnnnn_`
 These files need to be whitelisted for reading by
 [`rgpiod`](https://github.com/ebaauw/homebridge-rpi/wiki/Install-and-Configure-%60rgpiod%60#enable-remote-access-and-access-control) or [`pigpiod`](https://github.com/ebaauw/homebridge-rpi/wiki/Install-and-Configure-%60pigpiod%60#enable-remote-access-and-access-control).
 
-Check with `rpi -H `_host_` ds1820b `_nnnnnnnnnnnn_ that the sensor can be read remotely.
+Check with `rpi -H `_host_` ds18b20 `_nnnnnnnnnnnn_ that the sensor can be read remotely.
